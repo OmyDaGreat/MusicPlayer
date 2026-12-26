@@ -35,7 +35,7 @@ dependencies {
     // Enhanced metadata extraction and artwork support
     implementation("org:jaudiotagger:2.0.3") // Use available version
     implementation("org.mp4parser:isoparser:1.9.56") // For M4A/MP4 parsing
-    implementation("com.drewnoakes:metadata-extractor:2.19.0") // Additional metadata extraction
+    implementation("com.drewnoakes:metadata-extractor:2.22.0") // Additional metadata extraction
 
     // Enhanced metadata support for more formats
     implementation("com.mpatric:mp3agic:0.9.1") // Alternative MP3 metadata
