@@ -39,7 +39,7 @@ dependencies {
 
     // Enhanced metadata support for more formats
     implementation("com.mpatric:mp3agic:0.9.1") // Alternative MP3 metadata
-    implementation("org.gagravarr:vorbis-java-core:0.8") // Ogg/Vorbis metadata
+    implementation("org.gagravarr:vorbis-java-core:0.10") // Ogg/Vorbis metadata
 
     // HTTP client for downloading - updated versions
     implementation("io.ktor:ktor-client-core:2.3.13")
